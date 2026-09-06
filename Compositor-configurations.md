@@ -6,6 +6,8 @@ These configurations are optional NVIDIA, Wayland, X11, and compositor tuning in
 
 Use only the section that matches your desktop environment and display server.
 
+Kernel Autotune focuses on kernel and system performance tuning. Desktop/compositor configuration is intentionally left to the user because automatically modifying global environment variables, compositor configuration, kernel module parameters, or system services can have unintended consequences.
+
 > **Important:** Do not blindly apply every configuration on this page. NVIDIA settings can behave differently depending on your driver version, compositor, desktop environment, and whether you are running X11 or Wayland.
 
 ---
